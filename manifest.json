@@ -1,0 +1,10 @@
+{
+  "name": "Mabe Productions — Media Pembelajaran Interaktif",
+  "short_name": "Mabe Productions",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#16327a",
+  "description": "Marketplace dan ruang media pembelajaran interaktif Kurikulum Merdeka berbasis mode luring."
+}
